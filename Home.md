@@ -7,6 +7,17 @@ Welcome to the buy-or-bye-frontend wiki!
 - Fork/Sync fork/Pull Request는 자신의 깃허브 저장소에 있는 버튼으로 해주시면 되고
 - Clone/Pull/Push는 깃 배시를 다운 받아서 명령어로 해주시면 됩니다.
 - 깃 배시는 .git 파일이 있는 폴더에서 마우스 오른쪽 클릭 - Open Git Bash Here 로 여시면 됩니다.
+- 깃 배시를 처음 사용하시면 환경 설정을 해줘야 합니다.
+- 깃 환경설정:
+  ```
+  git config --global user.name <자신 깃허브 id>
+  ```
+  ```
+  git config --global user.email <자신 이메일>
+  ```
+  ```
+  git config --local core.editor "code --wait"
+  ```
 - Clone 명령어:
   ```
   git clone <개인 리포지토리 주소>
@@ -22,6 +33,7 @@ Welcome to the buy-or-bye-frontend wiki!
   ```
   git commit
   ```
+  - 여기서 vs code 열리면 맨 윗줄에 아무 메세지 입력 후 저장 그리고 닫기
   ```
   git push
   ```
