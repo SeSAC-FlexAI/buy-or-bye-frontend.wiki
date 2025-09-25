@@ -9,8 +9,20 @@
 
 
 ## 파일 공유/다운 흐름
+```mermaid
+---
+config:
+  layout: elk
+  theme: default
+---
+flowchart TB
+    orgRepo["조직 리포지토리
+    (SeSAC-FlexAI)"] -- Fork/Sync fork --> personalRepo["개인 리포지토리"]
+    personalRepo -- Clone/Pull --> localRepo["로컬 리포지토리"]
+    localRepo -- Push --> personalRepo
+    personalRepo -- Pull Request --> orgRepo
 
-<img width="300" alt="Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-09-25-061750" src="https://github.com/user-attachments/assets/955874d3-b4f1-4b3b-9e62-e86f784903f8" />
+```
 
 - Fork/Sync fork/Pull Request는 자신의 깃허브 저장소에 있는 버튼으로 해주시면 되고
 - Clone/Pull/Push는 깃 배시를 다운 받아서 명령어로 해주시면 됩니다.
@@ -72,4 +84,23 @@
 - github: 보여주기용
 
 ## 포지셔닝 맵(수정 필요)
-<img width="500" alt="Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-09-25-080718" src="https://github.com/user-attachments/assets/61528d53-55bf-47c5-849b-ce14a9c238f8" />
+```mermaid
+---
+config:
+  layout: elk
+  theme: default
+---
+quadrantChart
+  title 포지셔닝 맵
+  x-axis "기능 다양성 낮음" --> "기능 다양성 높음"
+  y-axis "개인화 수준 낮음" --> "개인화 수준 높음"
+  quadrant-1 "차별화 영역"
+  quadrant-2 "프리미엄 영역"
+  quadrant-3 "기본 영역"
+  quadrant-4 "특화 영역"
+  "꼬박 가계부": [0.3, 0.2]
+  "편한 가계부": [0.35, 0.3]
+  "뱅크샐러드": [0.7, 0.6]
+  "토스": [0.8, 0.6]
+  "바이올바이": [0.75, 0.9]
+```
