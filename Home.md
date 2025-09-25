@@ -53,3 +53,8 @@
   ```
   git push
   ```
+
+## 우리의 사용 기술
+- javascript 기반 React
+- FastAPI
+- SQLite
