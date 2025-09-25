@@ -2,9 +2,13 @@
 
 - 깃허브는 파일 공유 + 간단한 편집 기능 있는 사이트입니다.
 
+
 ## 깃(깃 배시)이란?
 
 - 깃은 깃허브랑 자신 개인 컴퓨터랑 연결해서 파일 올리거나 다운받거나 하는 프로그램입니다.
+
+
+## 파일 공유/다운 흐름
 
 <img width="300" alt="Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-09-25-061750" src="https://github.com/user-attachments/assets/955874d3-b4f1-4b3b-9e62-e86f784903f8" />
 
