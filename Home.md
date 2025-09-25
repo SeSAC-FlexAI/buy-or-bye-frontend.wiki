@@ -65,3 +65,9 @@
 - pinecone: 정책 문서 저장할 RAG용 벡터 db
 ### 2차 확장 시 추가 기술
 - react native: 앱 개발
+
+### 협업 도구
+- microsoft teams
+- notion: 내수용
+- github: 보여주기용
+- 
