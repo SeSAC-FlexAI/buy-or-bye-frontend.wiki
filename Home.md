@@ -55,8 +55,13 @@
   ```
 
 ## 우리의 사용 기술
-- javascript 기반 React
-- ngrok
+- javascript 기반 React: 프론트
+- ngrok: 로컬 서버 공개 서버로 만들어서 모바일 반응형 테스트
 - Python
-- FastAPI
-- SQLite
+- FastAPI: api 생성
+- SQLite: 개인 재무 정보 저장
+### 1차 확장 시 추가 기술
+- supabase: 로그인 정보 저장할 db
+- pinecone: 정책 문서 저장할 RAG용 벡터 db
+### 2차 확장 시 추가 기술
+- react native: 앱 개발
