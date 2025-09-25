@@ -70,4 +70,3 @@
 - microsoft teams
 - notion: 내수용
 - github: 보여주기용
-- 
