@@ -70,3 +70,6 @@
 - microsoft teams
 - notion: 내수용
 - github: 보여주기용
+
+## 포지셔닝 맵(수정 필요)
+<img width="500" alt="Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-09-25-080718" src="https://github.com/user-attachments/assets/61528d53-55bf-47c5-849b-ce14a9c238f8" />
