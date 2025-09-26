@@ -162,18 +162,21 @@ gantt
 npm create vite@latest
 ```
 ```
-npm install -D tailwindcss postcss autoprefixer openai express cors dotenv
+npm install -D tailwindcss postcss autoprefixer openai express cors dotenv react-icons
 ```
 ```
 npm run dev
 ```
+### 챗봇 테스트하려면 새로운 cmd에 명령어 입력
+```
+node server.cjs
+```
+### 경로 확인
+- App.jsx 코드 확인
 - /quiz
 - /analysis
 - /dashboard
 - /ledger
 - /mypage
 - /asset
-### 챗봇 테스트하려면 새로운 cmd에 명령어 입력
-```
-node server.cjs
-```
+- 등등의 페이지가 있습니다.
