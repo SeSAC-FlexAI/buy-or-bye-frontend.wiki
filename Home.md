@@ -89,12 +89,12 @@ architecture-beta
         db_supabase:R -- L:server_fastapi
         db_pinecone:R -- L:server_fastapi
     
-    group client(users)[Client Applications]
+    group client(internet)[Client Applications]
         service frontend_react(internet)[React Frontend] in client
         service db_sqlite(database)[SQLite DB] in client
         db_sqlite:L -- R:frontend_react
 
-        service frontend_rn(mobile)[React Native App] in client
+        service frontend_rn(internet)[React Native App] in client
         service db_sqlite2(database)[SQLite DB] in client
         db_sqlite2:L -- R:frontend_rn
     
