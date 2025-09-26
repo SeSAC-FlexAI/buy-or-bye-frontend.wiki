@@ -78,6 +78,31 @@ flowchart TB
 ### 2차 확장 시 추가 기술
 - react native: 앱 개발
 
+## 아키텍처 구조
+```mermaid
+architecture-beta
+    group api(cloud)[API Backend]
+        service db_supabase(database)[Supabase DB] in api
+        service db_pinecone(database)[Pinecone Vector DB] in api
+        service server_fastapi(server)[FastAPI Server] in api
+
+        db_supabase:R -- L:server_fastapi
+        db_pinecone:R -- L:server_fastapi
+    
+    group client(users)[Client Applications]
+        service frontend_react(browser)[React Frontend] in client
+        service db_sqlite(database)[SQLite DB] in client
+        db_sqlite:L -- R:frontend_react
+
+        service frontend_rn(mobile)[React Native App] in client
+        service db_sqlite2(database)[SQLite DB] in client
+        db_sqlite2:L -- R:frontend_rn
+    
+    frontend_react:R -- L:server_fastapi
+    frontend_rn:R -- L:server_fastapi
+```
+
+
 ### 협업 도구
 - microsoft teams
 - notion: 내수용
