@@ -156,6 +156,7 @@ gantt
 ```
 
 ## 프론트 엔드 실행 방법
+- .env 팀즈or노션에서 받아서 프로젝트 폴더에 넣기
 - 클론 후 cmd에서 환경 설정:
 ```
 npm create vite@latest
@@ -166,7 +167,13 @@ npm install -D tailwindcss postcss autoprefixer openai express cors dotenv
 ```
 npm run dev
 ```
-### 챗봇 실행 시 새로운 cmd에 명령어 입력
+- /quiz
+- /analysis
+- /dashboard
+- /ledger
+- /mypage
+- /asset
+### 챗봇 테스트하려면 새로운 cmd에 명령어 입력
 ```
 node server.cjs
 ```
