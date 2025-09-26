@@ -40,7 +40,7 @@ flowchart TB
   git config --global user.email <자신 이메일>
   ```
   ```
-  git config --local core.editor "code --wait"
+  git config --global core.editor "code --wait"
   ```
 
 
