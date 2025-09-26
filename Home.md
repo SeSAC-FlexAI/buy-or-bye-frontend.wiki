@@ -163,3 +163,6 @@ npm create vite@latest
 ```
 npm install -D tailwindcss postcss autoprefixer openai express cors dotenv
 ```
+```
+npm run dev
+```
