@@ -154,6 +154,18 @@ gantt
     최종 발표 준비 및 문서화     :c2, after c1, 2d
     프로젝트 최종 완성         :d1, 2025-10-13, 1d
 ```
+## 백엔드 실행 방법
+- 클론 후 cmd에서 실행
+```
+python -m venv venv
+```
+```
+venv\Scripts\activate
+```
+```
+pip install -r requirements.txt
+```
+
 
 ## 프론트 엔드 실행 방법
 - .env 팀즈or노션에서 받아서 프로젝트 폴더에 넣기
