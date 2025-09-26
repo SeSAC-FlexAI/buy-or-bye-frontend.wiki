@@ -90,7 +90,7 @@ architecture-beta
         db_pinecone:R -- L:server_fastapi
     
     group client(users)[Client Applications]
-        service frontend_react(browser)[React Frontend] in client
+        service frontend_react(internet)[React Frontend] in client
         service db_sqlite(database)[SQLite DB] in client
         db_sqlite:L -- R:frontend_react
 
