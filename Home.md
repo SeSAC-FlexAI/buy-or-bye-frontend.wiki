@@ -166,3 +166,7 @@ npm install -D tailwindcss postcss autoprefixer openai express cors dotenv
 ```
 npm run dev
 ```
+### 챗봇 실행 시 새로운 cmd에 명령어 입력
+```
+node server.cjs
+```
