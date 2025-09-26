@@ -129,3 +129,10 @@ gantt
     최종 발표 준비 및 문서화     :c2, after c1, 2d
     프로젝트 최종 완성         :d1, 2025-10-13, 1d
 ```
+
+```
+npm create vite@latest
+```
+```
+npm install -D tailwindcss postcss autoprefixer
+```
