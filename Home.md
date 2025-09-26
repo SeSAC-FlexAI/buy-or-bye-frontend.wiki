@@ -174,7 +174,7 @@ pip install -r requirements.txt
 npm create vite@latest
 ```
 ```
-npm install -D tailwindcss postcss autoprefixer openai express cors dotenv react-icons
+npm install -D tailwindcss postcss autoprefixer openai express cors dotenv react-icons chartjs-plugin-datalabels
 ```
 ```
 npm run dev
