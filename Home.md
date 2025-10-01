@@ -174,6 +174,26 @@ pip install -r requirements.txt
 npm create vite@latest
 ```
 ```
+◇  Project name:
+│  vite-project
+│
+◇  Target directory "vite-project" is not empty. Please choose how to proceed:
+│  Remove existing files and continue
+│
+◇  Select a framework:
+│  React
+│
+◇  Select a variant:
+│  JavaScript
+│
+◇  Use rolldown-vite (Experimental)?:
+│  No
+│
+◇  Install with npm and start now?
+│  No
+```
+Remove existing files and continue
+```
 npm install -D tailwindcss postcss autoprefixer openai express cors dotenv react-icons chartjs-plugin-datalabels papaparse
 ```
 ```
